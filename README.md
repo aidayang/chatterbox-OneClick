@@ -62,6 +62,8 @@ chatterbox多人对话声音克隆语音合成免安装一键启动整合包
 
 “生成历史”区域保留最近 50 条记录，可点击 “清空历史” 重置
 
+视频教程：https://www.youtube.com/watch?v=JDEJBmFR0dU
+
 ## 注意事项
 
 推荐 GPU：NVIDIA 显卡（CUDA），4GB+ 显存
